@@ -1,5 +1,13 @@
 [
   {
+    "timestamp": "2026-12-08 00:32:48",
+    "user": "Misha7536",
+    "action": "staff_add",
+    "target": "Участник ak",
+    "before": "Без доступа",
+    "after": "Редактор цен"
+  },
+  {
     "timestamp": "2026-12-08 00:32:10",
     "user": "Misha7536",
     "action": "price",
