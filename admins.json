@@ -7,6 +7,13 @@
       "role": "owner",
       "nick_enc": "V2G+Gi+ff6ULS591uYTIl9s=",
       "token_enc": "V2EGGCvZwJn3T+K6tvpopGescPC9iKBVtrml/SM+boQZUGecNKeApUqLq3auylKh"
+    },
+    {
+      "user_hash": "a560dc9504148a7f3f2c63ffee785ae2591aa9a1b875fc5815c1a81ec6a84df4",
+      "pass_hash": "2ffd4dd7035137913c7ea976b98b5f9513a079429525e8201f75548e6d0da273",
+      "role": "staff",
+      "nick_plain": "akto",
+      "token_enc": "V2EGGCvZwJn3T+K6tvpopGescPC9iKBVtrml/SM+boQZUGecNKeApUqLq3auylKh"
     }
   ]
 }
