@@ -1,17 +1,12 @@
 {
-  "version": 1,
-  "roster": [
-    "WROFZ1iF0K27E9utxFzjNkjhDobLBogvOmQh6sreMLjEwiayEA==",
-    "VRHWJ+kSNStdhyPNhzaJZCiPbdZWBoUvNpRMcw=="
-  ],
-  "users": {
-    "5caa59ec2318dc34335a4769a124adb09f54bdaaa5ecac9118e892fe9b98ceb5": {
+  "version": 2,
+  "users": [
+    {
+      "user_hash": "04623c701bf64a0e60aa37050692195117494f1914cbd554272f1e2e63cb35a5",
+      "pass_hash": "2ffd4dd7035137913c7ea976b98b5f9513a079429525e8201f75548e6d0da273",
       "role": "owner",
-      "token": "O8Ips2tOsAJSNRMulRXs5M1syNLAqNX9Vqv0z/TT+88qzWqjGiuZfg=="
-    },
-    "9b6efc98bd18a3b274bdf7627af9da7c424d6530bd549ff47b363fd052026517": {
-      "role": "editor",
-      "token": "/AaMx/VOz4QV0qMlTsibKBB1EEjYEOaYNXVZ4T1JUG3tCc/XhCvm+A=="
+      "nick_enc": "V2G+Gi+ff6ULS591uYTIl9s=",
+      "token_enc": "V2EGGCvZwJn3T+K6tvpopGescPC9iKBVtrml/SM+boQZUGecNKeApUqLq3auylKh"
     }
-  }
+  ]
 }
