@@ -1,5 +1,13 @@
 [
   {
+    "timestamp": "2026-12-09 18:05:12",
+    "user": "Misha7536",
+    "action": "price",
+    "target": "Камень (stone)",
+    "before": "2 изуmr.",
+    "after": "1 изуmr."
+  },
+  {
     "timestamp": "2026-12-09 18:03:04",
     "user": "Misha7536",
     "action": "staff_remove",
