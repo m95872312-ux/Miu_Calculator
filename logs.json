@@ -1,5 +1,13 @@
 [
   {
+    "timestamp": "2026-12-09 18:03:04",
+    "user": "Misha7536",
+    "action": "staff_remove",
+    "target": "Участник ak",
+    "before": "Доступ активен",
+    "after": "Доступ удалён"
+  },
+  {
     "timestamp": "2026-12-08 07:38:30",
     "user": "ak",
     "action": "price",
