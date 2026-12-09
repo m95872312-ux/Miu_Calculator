@@ -1,5 +1,13 @@
 [
   {
+    "timestamp": "2026-12-09 18:43:13",
+    "user": "ak",
+    "action": "price",
+    "target": "Камень (stone)",
+    "before": "1 изуmr.",
+    "after": "2 изуmr."
+  },
+  {
     "timestamp": "2026-12-09 18:42:51",
     "user": "Misha7536",
     "action": "staff_add",
